@@ -1,0 +1,19 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+nltk = "*"
+fastapi = "*"
+fastapi-pagination = "*"
+uvicorn = "*"
+pydantic-settings = "*"
+python-dotenv = "*"
+
+[dev-packages]
+pytest = "*"
+httpx2 = "*"
+
+[requires]
+python_version = "3.15"
