@@ -39,3 +39,5 @@ uvicorn api.server:app --reload
 ```
 
 The count and number of entries vary with the requested word. A word with no matches returns a count of `0` and an empty `synsets` array. The `word` query parameter is required and must not be empty.
+
+`GET /api/v1/synset/sentences?word=dog&sentence=The%20dogs%20are%20friendly.&declinations=dogs` finds the definition selected for the word in the sentence. The `word` and `sentence` query parameters are required; repeat the optional `declinations` parameter for additional forms of the word. The response is the result returned by the definition lookup.
